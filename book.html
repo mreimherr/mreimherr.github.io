@@ -1,94 +1,97 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
-<html xmlns="http://www.w3.org/1999/xhtml"><!-- InstanceBegin template="/Templates/index.dwt" codeOutsideHTMLIsLocked="false" -->
-
+<!DOCTYPE html>
+<html lang="en">
 <head>
-<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
-<!-- InstanceBeginEditable name="doctitle" -->
-<title>Book - Reimherr - PSU</title>
-<!-- InstanceEndEditable -->
-<link href="twoColLiqLtHdr.css" rel="stylesheet" type="text/css" /><!--[if lte IE 7]>
-<style>
-.content { margin-right: -1px; } /* this 1px negative margin can be placed on any of the columns in this layout with the same corrective effect. */
-ul.nav a { zoom: 1; }  /* the zoom property gives IE the hasLayout trigger it needs to correct extra whiltespace between the links */
-</style>
-<![endif]-->
-<!-- InstanceBeginEditable name="head" -->
-<!-- InstanceEndEditable -->
-<script type="text/javascript">
-  var imageURLs = [
-       "images/Logo2.png"
-     , "images/logo3.jpg"
-	 , "images/logo4.jpg"
-	 , "images/logo5.jpg"
-	 , "images/logo6.jpg"
-	 , "images/logo7.jpg"
-	 , "images/logo8.jpg"
-	 , "images/logo9.jpg"
-	 , "images/logo10.jpg"
-  ];
-  function getImageTag() {
-    var img = '<img src=\"';
-    var randomIndex = Math.floor(Math.random() * imageURLs.length);
-    img += imageURLs[randomIndex];
-    img += '\" alt=\"Logo\" width=\"816\" height=\"254\" align=\"middle\" class=\"logo\"/>';
-    return img;
-  }
-</script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Book &mdash; Matthew Reimherr</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="style.css" rel="stylesheet" />
+  <script>
+    var bannerImages = [
+      "images/Logo2.png",
+      "images/logo3.jpg",
+      "images/logo4.jpg",
+      "images/logo5.jpg",
+      "images/logo6.jpg",
+      "images/logo7.jpg",
+      "images/logo8.jpg",
+      "images/logo9.jpg",
+      "images/logo10.jpg"
+    ];
+    function randomBanner() {
+      var idx = Math.floor(Math.random() * bannerImages.length);
+      document.getElementById('banner-img').src = bannerImages[idx];
+    }
+  </script>
 </head>
+<body onload="randomBanner()">
 
-<body>
+<nav>
+  <div class="nav-inner">
+    <a href="index.html" class="site-name">Matthew Reimherr</a>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="book.html" class="active">Book</a></li>
+      <li><a href="publications.html">Publications</a></li>
+      <li><a href="code.html">Code</a></li>
+      <li><a href="Documents/CV_Reimherr.pdf">CV</a></li>
+    </ul>
+  </div>
+</nav>
+
+<div class="banner">
+  <a href="index.html"><img id="banner-img" src="images/Logo2.png" alt="Banner" /></a>
+</div>
 
 <div class="container">
-<div class="header"><!-- end .header -->
-  <a href="index.html">
- 	<script type="text/javascript">
-  		document.write(getImageTag());
-	</script></a></div>
-  <div class="sidebar1">
-    <ul class="nav">
-      <li><a href="index.html" class="SideBarFont">Home</a></li>
-      <li><a href="research.html" class="SideBarFont">Research </a></li>
-      <li><a href="book.html" class="SideBarFont">FDA Book</a></li>
-      <!-- <li><a href="group.html" class="SideBarFont">Working Group</a></li> -->
-      <li><a href="codes.html" class="SideBarFont">Code</a></li>
-      <li><a href="teaching.html" class="SideBarFont">Teaching</a></li>
-            <li><a href="Documents/CV_Reimherr.pdf" class="SideBarFont">Curriculum Vitae</a></li>
-      <li><a href="http://www.stat.psu.edu" class="SideBarFont">PSU Statistics</a></li>
-      <li>
-    <div align="left" class="SideBarFont"></div>
-  </li>
-  </ul>
-      <p class="AddressFont">Matthew Reimherr<br />
-        Department of Statistics<br />
-      Penn State University<br />
-      411 Thomas Building<br />
-      University Park, PA 16802<br />
-      mreimherr@psu.edu<br />
-      (814) 865-2544      <br />
-    <a href="http://www.psu.edu"><img src="images/PS_HOR_RGB_2C.png" alt="PSULogo" width="140" hspace="0" /></a> <br>
-    <a href="https://www.amazon.science/"><img src="images/science-logo2.png" alt="AmazonLogo" width="140" hspace="0" /></a></p>
 
-  <!-- end .sidebar1 --></div>
-  <div class="content"><!-- InstanceBeginEditable name="Body" -->
-    <p class="SubTitleFont">Book - Introduction to FDA</p>
-    <p class="BodyFont"><img src="images/book_cover.jpg" width="300" alt="BookCover" hspace="20" style='float:right; margin:5px padding:5px;'/> <a href="http://www.stat.colostate.edu/~piotr/">Piotr Kokoszka</a> and myself have an <a href="http://www.amazon.com/Introduction-Functional-Analysis-Chapman-Statistical/dp/1498746349/"> introductory textbook</a> on Functional Data Analysis. This book introduces the core  methods and perspectives in FDA, alongside applications and computational tools.  Highlights include:</p>
-    <ul>
-      <li>Accessible to advanced undergraduates and MS students.</li>
-      <li>Advanced chapters for PhD students.</li>
-      <li>Problem sets for homeworks and practice.</li>
-      <li>Uses R, with example codes included for nearly all methods.</li>
-      <li>Covers a broad range of important topics and applications.</li>
-    </ul>
-<p class="BodyFont">Advanced chapters provide a deeper theoretical foundation for FDA, but are not required to understand the majority of the content of the book. Further topics include functional regression, sparse FDA, functional GLMs, spatial functional data, and functional time series.  <a href="Documents/KRBook_DataSets.zip" download> Datasets from the book can be downloaded  here</a>.</p>
+  <section>
+    <h2>Introduction to Functional Data Analysis</h2>
+    <div class="book-layout">
+      <img src="images/book_cover.jpg" alt="Introduction to Functional Data Analysis — Book Cover" class="book-cover" />
+      <div class="book-info">
+        <p class="book-authors">
+          <a href="http://www.stat.colostate.edu/~piotr/">Piotr Kokoszka</a> and Matthew Reimherr
+        </p>
+        <p class="book-publisher">Chapman &amp; Hall / CRC Press &nbsp;&middot;&nbsp; Texts in Statistical Science &nbsp;&middot;&nbsp; 2017</p>
+        <p>
+          An introductory textbook on Functional Data Analysis covering core methods, theory,
+          and applications. Designed to be accessible to students at multiple levels while
+          providing a solid foundation for research.
+        </p>
+        <ul>
+          <li>Accessible to advanced undergraduates and MS students</li>
+          <li>Advanced theoretical chapters for PhD-level work</li>
+          <li>Problem sets for homework and self-study</li>
+          <li>R-based, with example code for nearly all methods</li>
+          <li>Topics include functional regression, sparse FDA, functional GLMs, spatial functional data, and functional time series</li>
+        </ul>
+        <div class="links-row">
+          <a href="https://www.amazon.com/Introduction-Functional-Analysis-Chapman-Statistical/dp/1498746349/" class="btn filled">Buy on Amazon</a>
+          <a href="https://www.routledge.com/Introduction-to-Functional-Data-Analysis/Kokoszka-Reimherr/p/book/9781498746342" class="btn">Publisher Page</a>
+          <a href="Documents/KRBook_DataSets.zip" download class="btn">Download Datasets</a>
+        </div>
+      </div>
+    </div>
+  </section>
 
+  <section>
+    <h2>Second Edition</h2>
+    <span class="badge">In Preparation</span>
+    <p>
+      A second edition of <em>Introduction to Functional Data Analysis</em> is currently in preparation.
+      It will build on the first edition with updated and expanded methodology, new application areas,
+      and additional computational examples. More details will be posted here as they become available.
+    </p>
+  </section>
 
+</div>
 
+<footer>
+  <p>Landscape photos by Fred Reimherr.</p>
+</footer>
 
-
-  <!-- InstanceEndEditable --></div>
-  <div class="footer">
-    <p class="AddressFont">Landscape photos taken by Fred Reimherr.</p>
-    <!-- end .footer --></div>
-<!-- end .container --></div>
 </body>
-<!-- InstanceEnd --></html>
+</html>

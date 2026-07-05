@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Code &mdash; Matthew Reimherr</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="style.css" rel="stylesheet" />
+  <script>
+    var bannerImages = [
+      "images/Logo2.png",
+      "images/logo3.jpg",
+      "images/logo4.jpg",
+      "images/logo5.jpg",
+      "images/logo6.jpg",
+      "images/logo7.jpg",
+      "images/logo8.jpg",
+      "images/logo9.jpg",
+      "images/logo10.jpg"
+    ];
+    function randomBanner() {
+      var idx = Math.floor(Math.random() * bannerImages.length);
+      document.getElementById('banner-img').src = bannerImages[idx];
+    }
+  </script>
+</head>
+<body onload="randomBanner()">
+
+<nav>
+  <div class="nav-inner">
+    <a href="index.html" class="site-name">Matthew Reimherr</a>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="book.html">Book</a></li>
+      <li><a href="publications.html">Publications</a></li>
+      <li><a href="code.html" class="active">Code</a></li>
+      <li><a href="Documents/CV_Reimherr.pdf">CV</a></li>
+    </ul>
+  </div>
+</nav>
+
+<div class="banner">
+  <a href="index.html"><img id="banner-img" src="images/Logo2.png" alt="Banner" /></a>
+</div>
+
+<div class="container">
+
+  <section>
+    <h2>Code &amp; Software</h2>
+    <p>
+      Code for papers is provided here where possible. All methods are implemented in R or MATLAB
+      (sometimes with C++). If you need code for a paper not listed below, feel free to
+      <a href="mailto:mreimherr@psu.edu">send me an email</a>.
+    </p>
+    <ul>
+
+      <li>
+        <a href="https://github.com/lidom/ffscb"><strong>ffscb</strong></a> &mdash;
+        R package (authored by Dominik Liebl) for constructing fast and fair simultaneous
+        confidence bands. Also includes bands from the FRegion package.
+        Available on GitHub. Corresponding paper on
+        <a href="https://arxiv.org/abs/1910.00131">arXiv</a>.
+      </li>
+
+      <li>
+        <a href="https://github.com/hpchoi/fregion"><strong>FRegion</strong></a> &mdash;
+        R package (authored by Hyunphil Choi) for constructing confidence bands and
+        hypothesis testing for functional parameter estimates, based on Choi and Reimherr (2016).
+        Available on GitHub.
+      </li>
+
+      <li>
+        <a href="Documents/OfficialCode_v03_final_JRSSB.zip"><strong>Simulation Code</strong></a> &mdash;
+        Reimherr, Meng, and Nicolae (2021).
+      </li>
+
+      <li>
+        <a href="Documents/FonS_Example.zip"><strong>AFSL and FLAME</strong></a> &mdash;
+        Example scripts (R and MATLAB) for variable selection in high-dimensional
+        function-on-scalar regression. Data for the example is simulated and
+        discussed <a href="http://jeffgoldsmith.com/IWAFDA/shortcourse_data.html">here</a>.
+      </li>
+
+      <li>
+        <a href="Documents/FMINQUE/FMINQUE.m"><strong>FMINQUE</strong></a> &mdash;
+        MATLAB function for estimating variance components in scalar, vector, and functional
+        linear mixed effects models.
+        Examples: <a href="Documents/FMINQUE/scalar_example.m">scalar</a>,
+        <a href="Documents/FMINQUE/vector_example.m">vector</a>,
+        <a href="Documents/FMINQUE/functional_example.m">functional</a>.
+      </li>
+
+      <li>
+        R package for spatio-temporal change-point tests (Gromenko, Kokoszka, and Reimherr, 2015).
+        <a href="Documents/scpt_0.1.tar.gz">Source</a> and
+        <a href="Documents/scpt_sim_example.R">example script</a>.
+      </li>
+
+      <li>
+        <a href="Documents/Order_FAR_Example_and_Code/Order_FAR.R">R code</a> and
+        <a href="Documents/Order_FAR_Example_and_Code/Sim_Ex.R">simulation example</a>
+        for testing the order of a Functional Autoregressive Model
+        (Kokoszka and Reimherr, 2013).
+      </li>
+
+      <li>
+        <a href="Documents/tsRCode.txt">R code</a> and
+        <a href="Documents/tsSimulations.pdf">simulation study</a>
+        for a two-sample test for functional linear models
+        (Horv&aacute;th, Kokoszka, and Reimherr, 2009).
+      </li>
+
+    </ul>
+  </section>
+
+</div>
+
+<footer>
+  <p>Landscape photos by Fred Reimherr.</p>
+</footer>
+
+</body>
+</html>

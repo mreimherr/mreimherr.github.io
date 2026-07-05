@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Publications &mdash; Matthew Reimherr</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="style.css" rel="stylesheet" />
+  <script>
+    var bannerImages = [
+      "images/Logo2.png",
+      "images/logo3.jpg",
+      "images/logo4.jpg",
+      "images/logo5.jpg",
+      "images/logo6.jpg",
+      "images/logo7.jpg",
+      "images/logo8.jpg",
+      "images/logo9.jpg",
+      "images/logo10.jpg"
+    ];
+    function randomBanner() {
+      var idx = Math.floor(Math.random() * bannerImages.length);
+      document.getElementById('banner-img').src = bannerImages[idx];
+    }
+  </script>
+</head>
+<body onload="randomBanner()">
+
+<nav>
+  <div class="nav-inner">
+    <a href="index.html" class="site-name">Matthew Reimherr</a>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="book.html">Book</a></li>
+      <li><a href="publications.html" class="active">Publications</a></li>
+      <li><a href="code.html">Code</a></li>
+      <li><a href="Documents/CV_Reimherr.pdf">CV</a></li>
+    </ul>
+  </div>
+</nav>
+
+<div class="banner">
+  <a href="index.html"><img id="banner-img" src="images/Logo2.png" alt="Banner" /></a>
+</div>
+
+<div class="container">
+
+  <section>
+    <h2>Publications</h2>
+    <p>
+      My full publication list is available on Google Scholar and in my CV.
+      Most papers are also available as preprints on arXiv. All manuscripts
+      are available upon request.
+    </p>
+
+    <div class="scholar-stats">
+      <div class="scholar-stat">
+        <span class="number">3,460+</span>
+        <span class="label">Citations</span>
+      </div>
+      <div class="scholar-stat">
+        <span class="number">30</span>
+        <span class="label">h-index</span>
+      </div>
+      <div class="scholar-stat">
+        <span class="number">54</span>
+        <span class="label">i10-index</span>
+      </div>
+    </div>
+
+    <div class="links-row">
+      <a href="https://scholar.google.com/citations?user=UZcbx9gAAAAJ&hl=en" class="btn filled">Google Scholar</a>
+      <a href="https://arxiv.org/search/?searchtype=author&query=Reimherr%2C+M" class="btn">arXiv</a>
+      <a href="Documents/CV_Reimherr.pdf" class="btn">CV</a>
+    </div>
+  </section>
+
+  <section>
+    <h2>Recent Works</h2>
+    <ul class="paper-list">
+
+      <li>
+        <span class="paper-title"><a href="https://arxiv.org/abs/2509.25009">Efficient Difference-in-Differences Estimation when Outcomes are Missing at Random</a></span>
+        <span class="paper-meta">
+          L. Testa, E.H. Kennedy, and M. Reimherr &nbsp;&middot;&nbsp; 2025
+        </span>
+        <span class="paper-summary">
+          Develops doubly-robust estimators for difference-in-differences designs when outcome data
+          are partially missing. Combines semiparametric efficiency theory with modern causal inference methods.
+        </span>
+      </li>
+
+      <li>
+        <span class="paper-title"><a href="https://arxiv.org/abs/2501.06024">Doubly-Robust Functional Average Treatment Effect Estimation</a></span>
+        <span class="paper-meta">
+          L. Testa, T. Boschi, F. Chiaramonte, E.H. Kennedy, and M. Reimherr &nbsp;&middot;&nbsp;
+          <em>Journal of Causal Inference</em>, 2026
+        </span>
+        <span class="paper-summary">
+          Extends doubly-robust causal inference to settings where outcomes are functional observations.
+          Connects functional data analysis with modern semiparametric causal methods.
+        </span>
+      </li>
+
+      <li>
+        <span class="paper-title"><a href="https://arxiv.org/abs/2402.14966">Smoothness Adaptive Hypothesis Transfer Learning</a></span>
+        <span class="paper-meta">
+          H. Lin and M. Reimherr &nbsp;&middot;&nbsp; <em>ICML</em>, 2024
+        </span>
+        <span class="paper-summary">
+          Proposes adaptive transfer learning methods that automatically adjust to unknown smoothness
+          differences between source and target domains. Achieves minimax-optimal rates without
+          prior knowledge of the transfer difficulty.
+        </span>
+      </li>
+
+      <li>
+        <span class="paper-title"><a href="https://arxiv.org/abs/2309.00125">Pure Differential Privacy for Functional Summaries via a Laplace-like Process</a></span>
+        <span class="paper-meta">
+          H. Lin and M. Reimherr &nbsp;&middot;&nbsp;
+          <em>Journal of Machine Learning Research</em>, 2024
+        </span>
+        <span class="paper-summary">
+          Introduces a new privacy mechanism for releasing functional data summaries under pure
+          differential privacy. Provides strong theoretical guarantees while remaining practically tractable.
+        </span>
+      </li>
+
+      <li>
+        <span class="paper-title"><a href="https://arxiv.org/abs/2504.15225">M&sup2;AD: Multi-Sensor Multi-System Anomaly Detection through Global Scoring and Calibrated Thresholding</a></span>
+        <span class="paper-meta">
+          S. Alnegheimish, Z. He, A. Chandrayan, A. Pradhan, L. D&rsquo;Angelo, and M. Reimherr &nbsp;&middot;&nbsp;
+          <em>AISTATS</em>, 2025
+        </span>
+        <span class="paper-summary">
+          Tackles anomaly detection across heterogeneous multi-sensor systems by combining global
+          anomaly scoring with calibrated detection thresholds. Demonstrates strong empirical performance
+          on real-world industrial datasets.
+        </span>
+      </li>
+
+    </ul>
+  </section>
+
+  <section>
+    <h2>Selected Works</h2>
+    <ul class="paper-list">
+
+      <li>
+        <span class="paper-title"><a href="book.html">Introduction to Functional Data Analysis</a></span>
+        <span class="paper-meta">
+          P. Kokoszka and M. Reimherr &nbsp;&middot;&nbsp;
+          <em>Chapman &amp; Hall / CRC Press</em>, 2017 &nbsp;&middot;&nbsp;
+          834 citations
+        </span>
+        <span class="paper-summary">
+          The leading introductory textbook for the field, widely adopted in graduate statistics courses.
+          Covers core theory, methods, and R-based applications, with advanced chapters for PhD-level work.
+        </span>
+      </li>
+
+      <li>
+        <span class="paper-title"><a href="https://projecteuclid.org/euclid.aos/1256303536">Break Detection in the Covariance Structure of Multivariate Time Series Models</a></span>
+        <span class="paper-meta">
+          A. Aue, S. H&ouml;rmann, L. Horv&aacute;th, and M. Reimherr &nbsp;&middot;&nbsp;
+          <em>Annals of Statistics</em>, 2009 &nbsp;&middot;&nbsp;
+          510 citations
+        </span>
+        <span class="paper-summary">
+          Develops tests for detecting structural breaks in the covariance structure of multivariate time series.
+          A foundational paper in change-point analysis with wide applications in economics, finance, and environmental science.
+        </span>
+      </li>
+
+      <li>
+        <span class="paper-title"><a href="Documents/2013_JTSA_KR.pdf">Determining the Order of the Functional Autoregressive Model</a></span>
+        <span class="paper-meta">
+          P. Kokoszka and M. Reimherr &nbsp;&middot;&nbsp;
+          <em>Journal of Time Series Analysis</em>, 2013 &nbsp;&middot;&nbsp;
+          122 citations
+        </span>
+        <span class="paper-summary">
+          Proposes formal statistical tests for selecting the order of functional autoregressive models,
+          providing a principled approach to model selection in functional time series analysis.
+        </span>
+      </li>
+
+      <li>
+        <span class="paper-title"><a href="https://projecteuclid.org/journals/electronic-journal-of-statistics/volume-11/issue-1/The-function-on-scalar-LASSO-with-applications-to-longitudinal-GWAS/10.1214/17-EJS1260.full">The Function-on-Scalar LASSO with Applications to Longitudinal GWAS</a></span>
+        <span class="paper-meta">
+          R.F. Barber, M. Reimherr, and T. Schill &nbsp;&middot;&nbsp;
+          <em>Electronic Journal of Statistics</em>, 2017 &nbsp;&middot;&nbsp;
+          76 citations
+        </span>
+        <span class="paper-summary">
+          Introduces penalized regression for simultaneous variable selection and estimation when the response
+          is a functional observation. Scales to high-dimensional genomic settings and applied to longitudinal GWAS data.
+        </span>
+      </li>
+
+      <li>
+        <span class="paper-title"><a href="https://arxiv.org/abs/2104.09371">Nonlinear Functional Modeling Using Neural Networks</a></span>
+        <span class="paper-meta">
+          A.R. Rao and M. Reimherr &nbsp;&middot;&nbsp;
+          <em>Journal of Computational and Graphical Statistics</em>, 2023 &nbsp;&middot;&nbsp;
+          77 citations
+        </span>
+        <span class="paper-summary">
+          Extends functional data analysis to nonlinear functional regression using neural networks,
+          bridging classical FDA methodology with modern machine learning. Demonstrates strong empirical performance
+          on complex real-data applications.
+        </span>
+      </li>
+
+    </ul>
+  </section>
+
+</div>
+
+<footer>
+  <p>Landscape photos by Fred Reimherr.</p>
+</footer>
+
+</body>
+</html>
